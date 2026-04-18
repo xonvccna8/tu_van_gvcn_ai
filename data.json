@@ -1,0 +1,32 @@
+{
+  "journal": [
+    {
+      "type": "teacherLetter",
+      "teacherLetter": true,
+      "createdAt": "2026-04-18T15:27:58.376Z"
+    },
+    {
+      "type": "career",
+      "input": "",
+      "result": "Chị gợi ý em nên trao đổi thêm với cô chủ nhiệm để định hướng cụ thể hơn. Một số nghề phù hợp vùng cao có thể là du lịch cộng đồng, lâm nghiệp, sư phạm cắm bản, nông nghiệp kỹ thuật hoặc dịch vụ địa phương.",
+      "createdAt": "2026-04-18T16:30:10.970Z"
+    }
+  ],
+  "chat": [
+    {
+      "message": "hi",
+      "reply": "Chị đang ở chế độ local an toàn. Hãy đặt OPENAI_API_KEY ở backend để bật ChatGPT thật.",
+      "createdAt": "2026-04-18T17:04:08.318Z"
+    },
+    {
+      "message": "Chị ở đây với em, em cứ kể nhé.",
+      "reply": "Chị đang ở chế độ local an toàn. Hãy đặt OPENAI_API_KEY ở backend để bật ChatGPT thật.",
+      "createdAt": "2026-04-18T17:04:50.278Z"
+    }
+  ],
+  "careers": [],
+  "teacherLetters": [],
+  "stats": {
+    "updatedAt": "2026-04-18T17:04:50.278Z"
+  }
+}
