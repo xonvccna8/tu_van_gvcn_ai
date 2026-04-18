@@ -45,7 +45,7 @@ const TIPS = [
   { icon: "🌙", text: "Ngủ đủ 7-8 tiếng là cách tốt nhất để não em tự phục hồi mỗi ngày." },
 ];
 
-const API_URL = "http://localhost:8787/api/chat";
+const API_URL = "/api/chat";
 
 async function askAI(message) {
   try {
